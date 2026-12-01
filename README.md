@@ -1,4 +1,4 @@
-# Julisha Library 📚
+# Flexia Library 📚
 
 A free, open-source platform for hosting and accessing revision papers and study materials. Built with HTML, CSS, and JavaScript, and hosted on GitHub Pages.
 
